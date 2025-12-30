@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: white;
+}
+
+/* HEADER */
+header {
+  position: sticky;
+  top: 0;
+  background: #111;
+  padding: 15px;
+  text-align: center;
+}
+
+header input {
+  width: 90%;
+  max-width: 500px;
+  padding: 12px 16px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+/* CREW SECTION */
+.crew-section {
+  padding: 20px;
+}
+
+.crew-section h2 {
+  margin-bottom: 15px;
+}
+
+.crew-container {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+
+.crew-card {
+  min-width: 120px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.crew-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 15px;
+  object-fit: cover;
+  border: 2px solid #333;
+}
+
+.crew-card p {
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+/* WALLPAPERS */
+.wallpaper-section {
+  padding: 20px;
+}
+
+.wallpaper-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.wallpaper-card {
+  background: #181818;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.wallpaper-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.download-box {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.download-box a {
+  background: #e50914;
+  color: white;
+  text-align: center;
+  padding: 6px;
+  border-radius: 6px;
+  font-size: 14px;
+}

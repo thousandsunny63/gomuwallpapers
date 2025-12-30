@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GomuWalls</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <input type="text" id="searchInput" placeholder="Search wallpapers...">
+  </header>
+
+  <!-- CREW -->
+  <section class="crew-section">
+    <h2>Straw Hat Crew</h2>
+    <div class="crew-container">
+      <div class="crew-card" onclick="filterCrew('luffy')">
+        <img src="images/crew/luffy.jpg">
+        <p>Luffy</p>
+      </div>
+      <div class="crew-card" onclick="filterCrew('zoro')">
+        <img src="images/crew/zoro.jpg">
+        <p>Zoro</p>
+      </div>
+      <div class="crew-card" onclick="filterCrew('nami')">
+        <img src="images/crew/nami.jpg">
+        <p>Nami</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WALLPAPERS -->
+  <section class="wallpaper-section">
+    <h2>Featured Wallpapers</h2>
+    <div class="wallpaper-grid" id="wallpaperGrid"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
